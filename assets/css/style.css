@@ -242,3 +242,13 @@ body{overflow-x:clip}
 .brand-word span{color:var(--green);font-weight:500}
 .footer-brand .brand-symbol{width:39px;height:39px}
 @media(max-width:560px){.brand-symbol{width:38px;height:38px}.brand-symbol svg{width:27px;height:27px}.brand-word{font-size:19px}}
+
+
+/* Identité affinée : monogramme P et liaison en mouvement */
+.brand-symbol{width:44px;height:44px;border-radius:14px 14px 14px 5px;background:#24483d;box-shadow:0 5px 13px rgba(25,54,43,.12)}
+.brand-symbol:after{display:none}
+.brand-symbol svg{width:34px;height:34px;fill:none;stroke:#f7f5ed;stroke-width:3.1;stroke-linecap:round;stroke-linejoin:round}
+.brand-symbol svg circle{fill:#d2e66b;stroke:#d2e66b}
+.brand:hover .brand-symbol{transform:translateY(-2px) rotate(-3deg);background:#19392f;box-shadow:0 8px 18px rgba(25,54,43,.2)}
+.footer-brand .brand-symbol{width:40px;height:40px}
+@media(max-width:560px){.brand-symbol{width:39px;height:39px}.brand-symbol svg{width:30px;height:30px}}
