@@ -1,141 +1,69 @@
 <!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Trouvez les professionnels et services de proximité dont vous avez besoin à Abidjan.">
-  <meta name="theme-color" content="#142d27">
-  <title>ProxiServices — Les talents d'ici</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script src="assets/js/main.js" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Trouvez et contactez des professionnels près de chez vous à Abidjan.">
+<meta name="theme-color" content="#f5f4ef">
+<title>ProxiServices — Trouver un professionnel à Abidjan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"><script src="assets/js/main.js" defer></script>
 </head>
 <body>
-  <div class="topline"><span class="topline-mark"></span><span>LES TALENTS D'ABIDJAN, À PORTÉE DE MAIN</span><span class="topline-right">PROXIMITÉ · SAVOIR-FAIRE · CONTACT DIRECT</span></div>
-  <header class="site-header">
-    <a class="brand" href="#accueil" aria-label="ProxiServices, accueil">
-      <span class="brand-symbol"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 20 7l14 23H6Z"/><path d="M13 30c0-6 2.5-9.4 7-11 4.5 1.6 7 5 7 11M20 19v11"/></svg></span>
-      <span class="brand-word">proxi<span>services</span><small>LES TALENTS D'ICI</small></span>
-    </a>
-    <nav class="desktop-nav" aria-label="Navigation principale">
-      <a class="nav-link active" href="#accueil">Accueil</a>
-      <a class="nav-link" href="#categories">Trouver un service</a>
-      <a class="nav-link" href="#fonctionnement">Le concept</a>
-    </nav>
-    <div class="header-actions">
-      <a class="login-link" href="#connexion">Se connecter</a>
-      <a class="header-cta" href="#inscription">Je suis professionnel <span>↗</span></a>
-    </div>
-    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
-  </header>
+<header class="site-header">
+ <a class="brand" href="#accueil" aria-label="ProxiServices, accueil"><span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 29V11h9.5c5 0 8 2.8 8 7.2s-3 7.1-8 7.1H8m17-7.1L33 29M25 18.2h8"/></svg></span><span class="brand-name">proxi<span>services</span></span></a>
+ <nav class="desktop-nav" aria-label="Navigation principale"><a class="nav-link active" href="#accueil">Accueil</a><a class="nav-link" href="#categories">Services</a><a class="nav-link" href="#comment-ca-marche">Comment ça marche</a></nav>
+ <div class="header-actions"><a class="login-link" href="#connexion">Connexion</a><a class="header-cta" href="#inscription">Référencer mon activité <span>↗</span></a></div>
+ <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<main>
+<section class="hero" id="accueil">
+ <div class="hero-main">
+  <div class="hero-copy">
+   <p class="hero-kicker"><span></span> ANNUAIRE DE SERVICES · ABIDJAN</p>
+   <h1>Le bon professionnel<br>pour <span>chaque besoin.</span></h1>
+   <p class="hero-description">Recherchez un artisan, un spécialiste ou un service près de chez vous. Consultez les profils et contactez directement le professionnel.</p>
+  </div>
+  <form class="search-panel" id="search-form">
+   <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span><small>QUEL SERVICE ?</small><input id="service-query" type="search" placeholder="Ex. : plombier, couturière…" autocomplete="off"></span></label>
+   <label class="search-field search-location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10.2c0 5.2-7 11-7 11s-7-5.8-7-11a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg><span><small>QUELLE ZONE ?</small><select id="location-query"><option value="">Toute la ville</option><option>Cocody</option><option>Yopougon</option><option>Marcory</option><option>Abobo</option><option>Plateau</option><option>Port-Bouët</option></select></span></label>
+   <button class="search-button" type="submit" aria-label="Rechercher"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><span>Rechercher</span></button>
+  </form>
+  <div class="quick-search"><span>Suggestions :</span><button class="suggestion" type="button" data-query="Plomberie">Plomberie</button><button class="suggestion" type="button" data-query="Coiffure">Coiffure</button><button class="suggestion" type="button" data-query="Électricité">Électricité</button></div>
+ </div>
+ <div class="hero-visual">
+  <div class="hero-image hero-image-large"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=90" alt="Électricien professionnel en intervention"><span class="image-tag">MAISON & TRAVAUX</span></div>
+  <div class="hero-image hero-image-small"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=700&q=85" alt="Espace professionnel de coiffure"><span class="image-tag">BEAUTÉ & SOIN</span></div>
+  <div class="visual-index"><span>01</span><i></i><span>02</span></div>
+  <div class="visual-note">DES SERVICES<br>À PROXIMITÉ.</div>
+ </div>
+ <div class="hero-bottom"><span>01</span><span class="bottom-line"></span><span>RECHERCHER · COMPARER · CONTACTER</span></div>
+</section>
 
-  <main>
-    <section class="hero" id="accueil">
-      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-square"></span> LE BON TALENT EST SOUVENT TOUT PRÈS</p>
-        <h1>Il y a des gens<br>qui savent <em>faire.</em><br><span>Et vous allez</span><br><em>les trouver.</em></h1>
-        <p class="hero-description">Un dépannage, une coiffure, un coup de main à la maison… Découvrez les professionnels qui font vivre nos quartiers.</p>
-        <form class="search-panel" id="search-form">
-          <label class="search-field">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
-            <span class="field-content"><span class="field-label">JE RECHERCHE</span><input id="service-query" type="search" placeholder="Plombier, coiffeuse, électricien…" autocomplete="off"></span>
-          </label>
-          <span class="search-divider"></span>
-          <label class="search-field location-field">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10.2c0 5.2-7 11-7 11s-7-5.8-7-11a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg>
-            <span class="field-content"><span class="field-label">DANS QUELLE ZONE ?</span><select id="location-query"><option value="">Tout Abidjan</option><option>Cocody</option><option>Yopougon</option><option>Marcory</option><option>Abobo</option><option>Plateau</option><option>Port-Bouët</option></select></span>
-          </label>
-          <button class="search-button" type="submit" aria-label="Lancer la recherche"><span>Explorer</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </form>
-        <div class="popular-searches"><span>POUR COMMENCER</span><button class="suggestion" type="button" data-query="Plomberie">Plomberie</button><button class="suggestion" type="button" data-query="Coiffure">Coiffure</button><button class="suggestion" type="button" data-query="Ménage">Ménage</button></div>
-      </div>
-      <div class="hero-art">
-        <div class="hero-photo-main"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=90" alt="Artisan électricien concentré sur son travail"></div>
-        <div class="photo-tint"></div>
-        <div class="hero-photo-small"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=500&q=85" alt="Professionnel réalisant une prestation de coiffure"></div>
-        <div class="round-stamp"><span>LE SAVOIR-FAIRE</span><strong>LOCAL</strong><i>✳</i><span>FAIT LA DIFFÉRENCE</span></div>
-        <div class="hero-image-caption"><span class="caption-rule"></span><span>DES MAINS EXPERTES.<br><strong>DES SERVICES QUI COMPTENT.</strong></span></div>
-        <div class="hero-side-note">ABIDJAN & ENVIRONS <b>—</b> CÔTE D'IVOIRE</div>
-        <span class="hero-number">01<span>/</span>04</span>
-      </div>
-      <div class="hero-bottom-note"><span class="scroll-line"></span> FAITES DÉFILER POUR EXPLORER</div>
-    </section>
+<section class="category-section" id="categories">
+ <div class="section-head"><div><p class="section-eyebrow">PARCOURIR L'ANNUAIRE</p><h2>Que recherchez-vous<br><span>aujourd'hui ?</span></h2></div><p class="section-description">Choisissez un domaine pour découvrir les professionnels et les prestations disponibles.</p></div>
+ <div class="category-grid">
+  <a class="category-card category-wide" href="#recherche" data-category="Maison & travaux"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=85" alt="Travaux et rénovation"><span class="category-number">01</span><span class="category-info"><small>RÉPARATION · INSTALLATION · RÉNOVATION</small><strong>Maison & travaux</strong></span><span class="category-arrow">↗</span></a>
+  <a class="category-card" href="#recherche" data-category="Beauté & bien-être"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=85" alt="Salon de beauté"><span class="category-number">02</span><span class="category-info"><small>COIFFURE · SOIN · ESTHÉTIQUE</small><strong>Beauté & bien-être</strong></span><span class="category-arrow">↗</span></a>
+  <a class="category-card" href="#recherche" data-category="Maison au quotidien"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=85" alt="Entretien de la maison"><span class="category-number">03</span><span class="category-info"><small>MÉNAGE · ENTRETIEN · AIDE</small><strong>Maison au quotidien</strong></span><span class="category-arrow">↗</span></a>
+  <a class="category-card" href="#recherche" data-category="Événements"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=85" alt="Organisation d'événement"><span class="category-number">04</span><span class="category-info"><small>DÉCORATION · TRAITEUR · PHOTO</small><strong>Événements</strong></span><span class="category-arrow">↗</span></a>
+  <a class="category-card" href="#recherche" data-category="Cours & assistance"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=85" alt="Cours et accompagnement"><span class="category-number">05</span><span class="category-info"><small>FORMATION · SOUTIEN · INFORMATIQUE</small><strong>Cours & assistance</strong></span><span class="category-arrow">↗</span></a>
+  <a class="category-card category-wide" href="#recherche" data-category="Auto & mobilité"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1100&q=85" alt="Entretien automobile"><span class="category-number">06</span><span class="category-info"><small>MÉCANIQUE · ENTRETIEN · DÉPANNAGE</small><strong>Auto & mobilité</strong></span><span class="category-arrow">↗</span></a>
+ </div>
+ <p class="demo-note">Catégories de démonstration — la liste définitive sera définie avec le catalogue de ProxiServices.</p>
+</section>
 
-    <section class="intro-ribbon" aria-label="Les engagements ProxiServices">
-      <div class="ribbon-lead">PLUS PROCHE.<br><em>PLUS SIMPLE.</em></div>
-      <div class="ribbon-item"><span>01</span><p>Des professionnels<br>près de chez vous</p></div>
-      <div class="ribbon-item"><span>02</span><p>Des informations<br>claires pour choisir</p></div>
-      <div class="ribbon-item"><span>03</span><p>Un contact direct,<br>sans détour</p></div>
-      <div class="ribbon-aside">LE BON CONTACT<br>CHANGE TOUT.</div>
-    </section>
+<section class="how-section" id="comment-ca-marche">
+ <div class="how-visual"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1100&q=85" alt="Professionnel concentré sur son travail"><div class="how-caption"><span>PROXISERVICES</span><strong>Un annuaire simple.<br>Des contacts directs.</strong></div></div>
+ <div class="how-content"><p class="section-eyebrow">COMMENT ÇA MARCHE</p><h2>Votre recherche<br>en trois étapes.</h2><div class="how-steps">
+  <article class="how-step"><span>01</span><div><h3>Recherchez un service</h3><p>Saisissez un métier ou choisissez une catégorie, puis précisez votre zone.</p></div></article>
+  <article class="how-step"><span>02</span><div><h3>Consultez les profils</h3><p>Découvrez les activités, les prestations et les informations de contact.</p></div></article>
+  <article class="how-step"><span>03</span><div><h3>Contactez le professionnel</h3><p>Échangez directement pour présenter votre besoin et convenir des modalités.</p></div></article>
+ </div></div>
+</section>
 
-    <section class="categories-section" id="categories">
-      <div class="section-topline"><span>01 — EXPLORER</span><span>LES SERVICES DU QUOTIDIEN</span></div>
-      <div class="section-heading">
-        <div><p class="eyebrow eyebrow-dark">QU'EST-CE QU'IL VOUS FAUT ?</p><h2>Un besoin.<br><em>Une bonne adresse.</em></h2></div>
-        <div class="section-intro"><p>Parfois, la bonne personne est à quelques rues. Explorez les univers de services et trouvez le savoir-faire qu'il vous manque.</p><a href="#recherche" class="underlined-link">Voir tous les services <span>↗</span></a></div>
-      </div>
-      <div class="category-mosaic">
-        <a href="#recherche" class="category-card category-home" data-category="Maison & travaux">
-          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=85" alt="Travaux et rénovation d'une maison">
-          <span class="card-top"><b>01</b><span>MAISON</span></span><span class="category-copy"><small>RÉPARER · CONSTRUIRE · AMÉLIORER</small><strong>Maison &<br>travaux</strong></span><span class="card-arrow">↗</span>
-        </a>
-        <a href="#recherche" class="category-card category-beauty" data-category="Beauté & bien-être">
-          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=85" alt="Espace de coiffure et de beauté">
-          <span class="card-top"><b>02</b><span>PRENDRE SOIN</span></span><span class="category-copy"><small>BEAUTÉ · BIEN-ÊTRE</small><strong>Beauté &<br>bien-être</strong></span><span class="card-arrow">↗</span>
-        </a>
-        <a href="#recherche" class="category-card category-daily" data-category="Maison au quotidien">
-          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=85" alt="Entretien et aide à domicile">
-          <span class="card-top"><b>03</b><span>AU QUOTIDIEN</span></span><span class="category-copy"><small>ENTRETIEN · ASSISTANCE</small><strong>La maison<br>au quotidien</strong></span><span class="card-arrow">↗</span>
-        </a>
-        <a href="#recherche" class="category-card category-events" data-category="Événements">
-          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=85" alt="Décoration et organisation d'événement">
-          <span class="card-top"><b>04</b><span>LES GRANDS JOURS</span></span><span class="category-copy"><small>ORGANISER · CÉLÉBRER</small><strong>Événements</strong></span><span class="card-arrow">↗</span>
-        </a>
-        <a href="#recherche" class="category-card category-learning" data-category="Cours & assistance">
-          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=85" alt="Accompagnement scolaire">
-          <span class="card-top"><b>05</b><span>APPRENDRE</span></span><span class="category-copy"><small>COURS · ACCOMPAGNEMENT</small><strong>Cours &<br>assistance</strong></span><span class="card-arrow">↗</span>
-        </a>
-        <a href="#recherche" class="category-card category-auto" data-category="Auto & mobilité">
-          <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=85" alt="Entretien et réparation automobile">
-          <span class="card-top"><b>06</b><span>SE DÉPLACER</span></span><span class="category-copy"><small>ENTRETIEN · MOBILITÉ</small><strong>Auto & mobilité</strong></span><span class="card-arrow">↗</span>
-        </a>
-      </div>
-      <p class="demo-note">Univers présentés à titre illustratif. Le catalogue définitif sera établi avec les catégories réelles de la plateforme.</p>
-    </section>
-
-    <section class="manifesto" id="fonctionnement">
-      <div class="manifesto-visual">
-        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=85" alt="Professionnel au travail dans son atelier">
-        <span class="manifesto-photo-label">LE GESTE JUSTE, ÇA SE RECONNAÎT.</span>
-        <span class="manifesto-vertical">PROXISERVICES — ABIDJAN</span>
-      </div>
-      <div class="manifesto-copy"><p class="eyebrow eyebrow-light">02 — NOTRE CONVICTION</p><h2>Le talent n'a pas<br>besoin d'être loin<br>pour <em>briller.</em></h2><p class="manifesto-lead">Derrière chaque service, il y a une personne, un métier et un vrai savoir-faire.</p><p>ProxiServices rapproche celles et ceux qui cherchent un service des professionnels qui le proposent. Vous découvrez les profils, consultez les informations utiles et prenez contact directement.</p><a class="light-link" href="#fonctionnement">Découvrir notre démarche <span>↗</span></a><span class="manifesto-sign">P<span>/</span>S</span></div>
-    </section>
-
-    <section class="steps-section">
-      <div class="steps-heading"><p class="eyebrow eyebrow-dark">03 — EN TOUTE SIMPLICITÉ</p><h2>Du besoin<br>au <em>bon contact.</em></h2><p>Pas de parcours compliqué. Juste l'essentiel pour avancer.</p></div>
-      <div class="steps-list">
-        <article class="step"><span class="step-number">01</span><div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></div><div class="step-text"><h3>Vous exprimez votre besoin</h3><p>Choisissez un service et indiquez la zone qui vous arrange.</p></div><span class="step-arrow">↗</span></article>
-        <article class="step"><span class="step-number">02</span><div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="1"/><path d="M8 8h8M8 12h5M8 16h8"/></svg></div><div class="step-text"><h3>Vous explorez les profils</h3><p>Consultez les activités, les prestations et les zones couvertes.</p></div><span class="step-arrow">↗</span></article>
-        <article class="step"><span class="step-number">03</span><div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-5.1A8.5 8.5 0 1 1 21 11.5Z"/></svg></div><div class="step-text"><h3>Vous prenez contact</h3><p>Échangez directement avec le professionnel pour votre demande.</p></div><span class="step-arrow">↗</span></article>
-      </div>
-    </section>
-
-    <section class="join-section" id="inscription">
-      <div class="join-decoration">VOTRE MÉTIER A SA PLACE ICI</div>
-      <div class="join-content"><p class="eyebrow eyebrow-light">VOUS ÊTES PROFESSIONNEL ?</p><h2>Faites connaître<br>ce que vous <em>savez faire.</em></h2><p>Présentez votre activité, vos services et vos zones d'intervention. Les personnes autour de vous pourront vous trouver plus facilement.</p><a href="#connexion" class="join-button">Présenter mon activité <span>↗</span></a></div>
-      <div class="join-side"><span class="join-monogram">P.</span><span>LES TALENTS<br>ONT LEUR PLACE.</span></div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-main"><a class="brand brand-footer" href="#accueil"><span class="brand-symbol"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 30 20 7l14 23H6Z"/><path d="M13 30c0-6 2.5-9.4 7-11 4.5 1.6 7 5 7 11M20 19v11"/></svg></span><span class="brand-word">proxi<span>services</span><small>LES TALENTS D'ICI</small></span></a><p>Les bonnes personnes.<br><em>Juste à côté.</em></p><a class="back-top" href="#accueil">RETOUR EN HAUT ↑</a></div>
-    <div class="footer-bottom"><span>© 2026 ProxiServices — Prototype de conception.</span><span>Imaginé à Abidjan, pour les talents d'ici.</span></div>
-  </footer>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-</body>
-</html>
+<section class="provider-section" id="inscription"><div class="provider-inner"><div><p class="provider-kicker">VOUS PROPOSEZ DES SERVICES ?</p><h2>Votre activité mérite<br>d'être <span>visible.</span></h2><p>Créez votre profil professionnel, présentez vos prestations et indiquez les zones où vous intervenez.</p><a href="#connexion" class="provider-button">Référencer mon activité <span>↗</span></a></div><div class="provider-art" aria-hidden="true"><div class="provider-shape shape-one"></div><div class="provider-shape shape-two"></div><span>PRO.</span></div></div></section>
+</main>
+<footer class="site-footer"><div class="footer-top"><a class="brand footer-brand" href="#accueil"><span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 29V11h9.5c5 0 8 2.8 8 7.2s-3 7.1-8 7.1H8m17-7.1L33 29M25 18.2h8"/></svg></span><span class="brand-name">proxi<span>services</span></span></a><p>Un annuaire de professionnels<br>pour Abidjan et ses environs.</p><a class="back-top" href="#accueil">Retour en haut ↑</a></div><div class="footer-bottom"><span>© 2026 ProxiServices · Prototype de conception</span><span>Côte d'Ivoire</span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body></html>
