@@ -20,6 +20,7 @@ if(header&&menuButton){
    nav=document.createElement("nav");
    nav.className="mobile-nav";
    nav.setAttribute("aria-label","Navigation mobile");
+   nav.hidden=true;
    nav.innerHTML='<a href="#accueil">Accueil</a><a href="#domaines">Les domaines</a><a href="#fonctionnement">Le concept</a><a href="#professionnels">Espace professionnel</a><a href="#connexion">Se connecter</a>';
    header.appendChild(nav);
   }
