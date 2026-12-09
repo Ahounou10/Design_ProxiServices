@@ -229,3 +229,16 @@ body{overflow-x:clip}
 /* Nettoyage visuel : retrait du halo pointeur et du ruban animé */
 .cursor-aura{display:none!important}
 .service-ribbon,.ribbon-track{display:none!important}
+
+
+/* Signature de marque : symbole de proximité et de savoir-faire */
+.brand{gap:10px;text-decoration:none}
+.brand-symbol{width:42px;height:42px;display:grid;place-items:center;background:var(--green);border-radius:13px 13px 13px 4px;position:relative;overflow:hidden;transition:background .3s,transform .45s cubic-bezier(.2,.8,.2,1)}
+.brand-symbol:after{content:"";position:absolute;inset:4px;border:1px solid rgba(255,255,255,.16);border-radius:10px 10px 10px 2px;pointer-events:none}
+.brand-symbol svg{width:30px;height:30px;fill:none;stroke:#f7f5ed;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;position:relative;z-index:1}
+.brand-symbol svg circle{fill:var(--lime);stroke:none}
+.brand:hover .brand-symbol{transform:translateY(-2px) rotate(-4deg);background:var(--green-deep)}
+.brand-word{font-size:21px;letter-spacing:-1.15px;font-weight:800;color:#202a24}
+.brand-word span{color:var(--green);font-weight:500}
+.footer-brand .brand-symbol{width:39px;height:39px}
+@media(max-width:560px){.brand-symbol{width:38px;height:38px}.brand-symbol svg{width:27px;height:27px}.brand-word{font-size:19px}}
