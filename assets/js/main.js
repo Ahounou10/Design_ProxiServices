@@ -40,7 +40,7 @@ if(header&&menuButton){
  });
  getMenu().addEventListener("click",event=>{if(event.target.closest("a"))closeMenu();});
  document.addEventListener("keydown",event=>{if(event.key==="Escape")closeMenu();});
- window.addEventListener("resize",()=>{if(window.innerWidth>780)closeMenu();},{passive:true});
+ window.addEventListener("resize",()=>{if(window.innerWidth>980)closeMenu();},{passive:true});
 }
 
 // Une seule lecture du scroll pilote l'en-tête et la progression globale.
