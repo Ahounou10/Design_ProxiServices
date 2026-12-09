@@ -2,7 +2,6 @@ const header=document.querySelector("#site-header");
 const menuButton=document.querySelector(".menu-toggle");
 const toast=document.querySelector("#toast");
 const progress=document.querySelector(".scroll-progress span");
-const aura=document.querySelector(".cursor-aura");
 let toastTimer;
 
 function showMessage(message){
@@ -106,12 +105,6 @@ if(stage&&window.matchMedia("(hover:hover) and (pointer:fine)").matches&&!window
  stage.addEventListener("pointerleave",()=>{
   stage.style.transform="perspective(1000px) rotateX(0) rotateY(0)";
  });
-}
-if(aura&&window.matchMedia("(hover:hover) and (pointer:fine)").matches){
- window.addEventListener("pointermove",event=>{
-  aura.style.left=event.clientX+"px";
-  aura.style.top=event.clientY+"px";
- },{passive:true});
 }
 
 // Navigation active selon la section visible.
