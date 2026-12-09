@@ -276,3 +276,13 @@ body{overflow-x:clip}
  .brand-symbol svg{width:30px;height:30px}
  .brand-word{font-size:19px;letter-spacing:-1.1px}
 }
+
+
+/* Le même symbole est réutilisé dans le badge de la section manifeste */
+.image-stamp{gap:7px}
+.image-stamp>span{display:none}
+.image-stamp>svg{width:43px;height:43px;display:block;overflow:visible}
+.image-stamp>svg path{fill:none;stroke:var(--green);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.image-stamp>svg circle{fill:var(--green)}
+@media(max-width:780px){.image-stamp>svg{width:37px;height:37px}}
+@media(max-width:560px){.image-stamp>svg{width:32px;height:32px}}
