@@ -224,3 +224,8 @@ body{overflow-x:clip}
  .hero-stage{width:100%;height:300px}.hero-photo-main{right:12%}.hero-photo-detail{right:-1%;width:44%}.floating-tag{padding:8px 9px;font-size:7px;gap:7px}.floating-tag b{font-size:8px}.tag-craft{right:-2%;top:10%}.tag-local{left:-2%;top:58%}.tag-local svg{width:14px;height:14px}.stage-orbit{display:none}.service-ribbon{padding:13px 0}.ribbon-track{gap:22px}.ribbon-track span{font-size:13px}.domain-card:hover{transform:none}.cursor-aura{display:none}.image-stamp{animation:none}
 }
 @media(prefers-reduced-motion:reduce){.ribbon-track,.hero:after,.hero-photo-main,.hero-photo-detail,.floating-tag,.stage-orbit,.image-stamp{animation:none!important}.domain-card:before{display:none}}
+
+
+/* Nettoyage visuel : retrait du halo pointeur et du ruban animé */
+.cursor-aura{display:none!important}
+.service-ribbon,.ribbon-track{display:none!important}
