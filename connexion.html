@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Accédez à votre espace professionnel ProxiServices.">
+<meta name="theme-color" content="#f4f3ed">
+<title>Connexion — ProxiServices</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/auth.css">
+<script src="assets/js/auth.js" defer></script>
+</head>
+<body class="auth-page">
+<header class="auth-header">
+ <a class="brand" href="index.html" aria-label="ProxiServices, accueil"><span class="brand-symbol"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 14.5C17 14.5 20 20 24 24s7 9.5 15 9.5M9 33.5C17 33.5 20 28 24 24s7-9.5 15-9.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><circle cx="24" cy="24" r="4.1" fill="#d9eb78"/></svg></span><span class="brand-word">proxi<span>services</span></span></a>
+ <a class="back-link" href="index.html"> <span aria-hidden="true">←</span> Retour à l'accueil</a>
+</header>
+<main class="auth-layout">
+ <section class="auth-story" aria-label="Bienvenue sur ProxiServices">
+  <p class="eyebrow"><span></span> VOTRE ESPACE PROFESSIONNEL</p>
+  <h1>Votre activité,<br><em>à portée de main.</em></h1>
+  <p class="story-copy">Retrouvez votre espace pour présenter votre savoir-faire et garder vos informations professionnelles à jour.</p>
+  <div class="story-image"><img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=85" alt="Professionnel au travail"><span class="image-caption">Le savoir-faire local mérite d'être visible.</span></div>
+  <div class="story-foot"><span class="story-dot"></span> UN ANNUAIRE PENSÉ POUR LA PROXIMITÉ</div>
+ </section>
+ <section class="auth-panel-wrap">
+  <div class="auth-panel">
+   <div class="panel-heading"><p class="eyebrow"><span></span> HEUREUX DE VOUS REVOIR</p><h2>Se connecter</h2><p>Accédez à votre espace professionnel ou à l'administration.</p></div>
+   <form class="auth-form" id="login-form" novalidate>
+    <label class="field"><span>Adresse e-mail</span><input type="email" name="email" placeholder="nom@exemple.com" autocomplete="username" required></label>
+    <label class="field"><span>Mot de passe</span><span class="password-wrap"><input type="password" name="password" placeholder="Votre mot de passe" autocomplete="current-password" required><button class="password-toggle" type="button" aria-label="Afficher le mot de passe" data-password-toggle>Afficher</button></span></label>
+    <div class="form-meta"><label class="remember"><input type="checkbox" name="remember"> <span>Se souvenir de moi</span></label><a href="#" data-demo-link>Mot de passe oublié ?</a></div>
+    <button class="submit-button" type="submit">Se connecter <span aria-hidden="true">↗</span></button>
+    <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+   </form>
+   <div class="auth-switch"><span>Vous êtes prestataire et vous n'avez pas encore de compte ?</span><a href="inscription-prestataire.html">Créer mon espace professionnel <span aria-hidden="true">→</span></a></div>
+   <p class="access-note"><span aria-hidden="true">i</span> Les visiteurs peuvent consulter l'annuaire sans créer de compte. L'inscription est réservée aux professionnels.</p>
+  </div>
+ </section>
+</main>
+<footer class="auth-footer"><span>© 2026 ProxiServices</span><span>Abidjan, Côte d'Ivoire</span><a href="index.html">Découvrir l'annuaire</a></footer>
+</body>
+</html>

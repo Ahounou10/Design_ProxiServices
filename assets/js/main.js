@@ -21,7 +21,7 @@ if(header&&menuButton){
    nav.className="mobile-nav";
    nav.setAttribute("aria-label","Navigation mobile");
    nav.hidden=true;
-   nav.innerHTML='<a href="#accueil">Accueil</a><a href="#domaines">Les domaines</a><a href="#fonctionnement">Le concept</a><a href="#professionnels">Espace professionnel</a><a href="#connexion">Se connecter</a>';
+   nav.innerHTML='<a href="index.html#accueil">Accueil</a><a href="index.html#domaines">Les domaines</a><a href="index.html#fonctionnement">Le concept</a><a href="inscription-prestataire.html">Créer mon espace professionnel</a><a href="connexion.html">Se connecter</a>';
    header.appendChild(nav);
   }
   return nav;
