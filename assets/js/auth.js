@@ -21,7 +21,7 @@ if(loginForm){
  loginForm.addEventListener("submit",event=>{
   event.preventDefault();
   if(!loginForm.reportValidity())return;
-  showFeedback("Maquette de démonstration : la vérification du compte sera activée lors du branchement PHP et MySQL.");
+  showFeedback("Maquette de démonstration : la connexion par téléphone ou adresse e-mail sera activée lors du branchement PHP et MySQL.");
  });
 }
 
