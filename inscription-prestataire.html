@@ -32,7 +32,7 @@
     <div class="field-grid">
      <label class="field"><span>Nom de l'activité ou de l'entreprise</span><input name="business" type="text" placeholder="Ex. Atelier Kader" autocomplete="organization" required></label>
      <label class="field"><span>Nom du responsable</span><input name="contact" type="text" placeholder="Votre nom complet" autocomplete="name" required></label>
-     <label class="field"><span>Téléphone</span><input name="phone" type="tel" placeholder="07 00 00 00 00" autocomplete="tel" required></label>
+     <label class="field"><span>Téléphone</span><input name="phone" type="tel" placeholder="0700000000" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10" title="Saisissez exactement 10 chiffres, sans espaces." required></label>
      <label class="field"><span>Adresse e-mail <small>(facultatif)</small></span><input name="email" type="email" placeholder="nom@exemple.com" autocomplete="email"></label>
      <label class="field"><span>Mot de passe</span><span class="password-wrap"><input name="password" type="password" placeholder="8 caractères minimum" autocomplete="new-password" minlength="8" required><button class="password-toggle" type="button" aria-label="Afficher le mot de passe" data-password-toggle>Afficher</button></span></label>
      <label class="field"><span>Confirmer le mot de passe</span><input name="password_confirm" type="password" placeholder="Saisissez à nouveau le mot de passe" autocomplete="new-password" required></label>
