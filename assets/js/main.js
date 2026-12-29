@@ -14,34 +14,37 @@ function showMessage(message){
 
 // Navigation mobile accessible, refermée après sélection ou touche Échap.
 if(header&&menuButton){
- const getMenu=()=>{
-  let nav=header.querySelector(".mobile-nav");
-  if(!nav){
-   nav=document.createElement("nav");
-   nav.className="mobile-nav";
-   nav.setAttribute("aria-label","Navigation mobile");
-   nav.hidden=true;
-   nav.innerHTML='<a href="index.html#accueil">Accueil</a><a href="index.html#domaines">Les domaines</a><a href="index.html#fonctionnement">Le concept</a><a href="inscription-prestataire.html">Créer mon espace professionnel</a><a href="connexion.html">Se connecter</a>';
-   header.appendChild(nav);
-  }
-  return nav;
- };
+ const mobileNav=header.querySelector("#mobile-navigation");
  const closeMenu=()=>{
   header.classList.remove("menu-open");
   menuButton.setAttribute("aria-expanded","false");
   menuButton.setAttribute("aria-label","Ouvrir le menu");
-  getMenu().hidden=true;
+  if(mobileNav)mobileNav.hidden=true;
  };
  menuButton.addEventListener("click",()=>{
   const open=menuButton.getAttribute("aria-expanded")!=="true";
   menuButton.setAttribute("aria-expanded",String(open));
   menuButton.setAttribute("aria-label",open?"Fermer le menu":"Ouvrir le menu");
   header.classList.toggle("menu-open",open);
-  getMenu().hidden=!open;
+  if(mobileNav)mobileNav.hidden=!open;
  });
- getMenu().addEventListener("click",event=>{if(event.target.closest("a"))closeMenu();});
- document.addEventListener("keydown",event=>{if(event.key==="Escape")closeMenu();});
- window.addEventListener("resize",()=>{if(window.innerWidth>980)closeMenu();},{passive:true});
+ if(mobileNav){
+  mobileNav.addEventListener("click",event=>{
+   if(event.target.closest("a"))closeMenu();
+  });
+ }
+ document.addEventListener("keydown",event=>{
+  if(event.key==="Escape"&&menuButton.getAttribute("aria-expanded")==="true"){
+   closeMenu();
+   menuButton.focus();
+  }
+ });
+ document.addEventListener("click",event=>{
+  if(menuButton.getAttribute("aria-expanded")==="true"&&!header.contains(event.target))closeMenu();
+ });
+ window.addEventListener("resize",()=>{
+  if(window.innerWidth>980)closeMenu();
+ },{passive:true});
 }
 
 // Une seule lecture du scroll pilote l'en-tête et la progression globale.
