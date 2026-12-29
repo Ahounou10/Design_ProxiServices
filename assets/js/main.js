@@ -82,7 +82,7 @@ document.querySelectorAll(".domain-card").forEach(card=>card.addEventListener("c
 }));
 
 // Recherche de démonstration : aucun résultat fictif n'est affiché.
-const searchForm=document.querySelector("#search-form");
+const searchForm=document.querySelector("#recherche");
 if(searchForm)searchForm.addEventListener("submit",event=>{
  event.preventDefault();
  const service=serviceInput?.value.trim();

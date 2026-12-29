@@ -853,3 +853,15 @@ img { max-width: 100%; }
   }
   .reveal { transform: none; opacity: 1; }
 }
+
+
+/* Ajustements de finition — hiérarchie, interaction et sobriété */
+.hero-stage { transition: transform .35s ease; }
+.orbit-one, .orbit-two, .floating-tag { animation: none; }
+.domain-card:focus-visible, .provider-link:focus-visible, .header-cta:focus-visible, .mobile-nav a:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+.domain-card-bottom strong { text-wrap: balance; }
+.search-panel { scroll-margin-top: 105px; }
+.search-field input, .search-field select { min-height: 24px; }
+@media (max-width: 980px) { .hero-stage { transform: none !important; } }
+@media (max-width: 640px) { .hero-stage { height: clamp(250px, 70vw, 330px); } .hero-photo-main { inset: 0 12% 0 2%; } .hero-caption { max-width: 76%; } .domain-card { min-height: 175px; } .manifesto-image { overflow: visible; } .image-stamp { right: -12px; } .provider-band-inner { align-items: start; } }
+@media (max-width: 380px) { .hero h1 { letter-spacing: -2.1px; } .search-field { min-height: 42px; } .domain-card { min-height: 185px; } }
