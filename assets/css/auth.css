@@ -511,3 +511,11 @@ button,input{
 }
 
 }
+
+
+/* Finition des espaces professionnels */
+.auth-page :where(a, button, input):focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+.field > span small { color: #879187; font-size: 9px; font-weight: 500; }
+.story-foot { line-height: 1.6; }
+.auth-panel { border-radius: 2px; }
+@media (max-width: 760px) { .auth-story h1 { letter-spacing: -2.8px; } .story-image { min-height: 145px; } }
