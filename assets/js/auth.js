@@ -21,6 +21,16 @@ if(loginForm){
  loginForm.addEventListener("submit",event=>{
   event.preventDefault();
   if(!loginForm.reportValidity())return;
+
+  const identifier=loginForm.elements.identifier.value.trim();
+  const isEmail=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(identifier);
+  const phoneDigits=identifier.replace(/\\D/g,"");
+
+  if(!isEmail&&phoneDigits.length!==10){
+   showFeedback("Saisissez une adresse e-mail valide ou un numéro de téléphone à 10 chiffres.");
+   return;
+  }
+
   showFeedback("Maquette de démonstration : la connexion par téléphone ou adresse e-mail sera activée lors du branchement PHP et MySQL.");
  });
 }
