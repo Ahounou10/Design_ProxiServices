@@ -33,7 +33,7 @@ if(signupForm){
   const confirmation=signupForm.elements.password_confirm.value;
   if(password.length<8){showFeedback("Le mot de passe doit contenir au moins 8 caractères.");return;}
   if(password!==confirmation){showFeedback("Les deux mots de passe ne correspondent pas.");return;}
-  showFeedback("Maquette de démonstration : vos informations ne sont pas enregistrées. L’inscription sera activée après le raccordement du backend.");
+  window.location.href="inscription-terminee.html";
  });
 }
 
