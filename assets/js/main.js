@@ -87,7 +87,7 @@ if(searchForm)searchForm.addEventListener("submit",event=>{
  event.preventDefault();
  const service=serviceInput?.value.trim();
  const location=document.querySelector("#location-query")?.value;
- showMessage("La recherche de "+(service||"tous les services")+(location?" à "+location:"")+" sera disponible dès le branchement de l'annuaire.");
+ const params=new URLSearchParams();if(service)params.set("q",service);if(location)params.set("commune",location);window.location.href="recherche.html"+(params.toString()?"?"+params.toString():"");
 });
 
 // Léger mouvement de profondeur sur grand écran uniquement.
