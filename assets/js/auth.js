@@ -21,7 +21,7 @@ if(loginForm){
  loginForm.addEventListener("submit",event=>{
   event.preventDefault();
   if(!loginForm.reportValidity())return;
-  showFeedback("Maquette de démonstration : la connexion par téléphone ou adresse e-mail sera activée lors du branchement PHP et MySQL.");
+  showFeedback("Maquette de démonstration : aucune connexion réelle n’est effectuée et aucune donnée n’est envoyée.");
  });
 }
 
@@ -33,11 +33,11 @@ if(signupForm){
   const confirmation=signupForm.elements.password_confirm.value;
   if(password.length<8){showFeedback("Le mot de passe doit contenir au moins 8 caractères.");return;}
   if(password!==confirmation){showFeedback("Les deux mots de passe ne correspondent pas.");return;}
-  showFeedback("Maquette de démonstration : votre inscription ne sera enregistrée qu'après le raccordement au backend.");
+  showFeedback("Maquette de démonstration : vos informations ne sont pas enregistrées. L’inscription sera activée après le raccordement du backend.");
  });
 }
 
 document.querySelectorAll("[data-demo-link]").forEach(link=>link.addEventListener("click",event=>{
  event.preventDefault();
- showFeedback("La récupération du mot de passe sera ajoutée avec le module d'authentification.");
+ showFeedback("La récupération du mot de passe n’est pas encore disponible dans cette maquette.");
 }));
